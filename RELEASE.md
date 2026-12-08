@@ -25,7 +25,7 @@ Nothing in this list has been done yet. Each step says who does it.
     - publication date (P577): 2026-12-08, or the date of the Zenodo release if it differs.
     - official website (P856): https://agentreadyinbound.com
     - copyright licence (P275): Creative Commons Attribution 4.0 International.
-12. **Claude, after the item exists.** Add the Wikidata item to the site's structured data (`sameAs`), with a dated changelog entry.
+12. **Claude, after the item exists (Q142417710, created 2026-12-08).** Add the Wikidata item to the site's structured data (`sameAs`), with a dated changelog entry.
 
 ## Open decision for step 11
 
