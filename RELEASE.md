@@ -18,7 +18,7 @@ Nothing in this list has been done yet. Each step says who does it.
 10. **Owner.** Confirm the work appears on ORCID (https://orcid.org/0009-0007-6846-939X). If the DataCite auto-update is not switched on, add it by hand: Works, Add, Search and link, DataCite, or Add manually with the DOI.
 11. **Owner.** Create the Wikidata item, by hand:
     - Label: Agent-Ready Inbound. Description: a short neutral line, for example "checklist for B2B inbound through AI assistants".
-    - instance of (P31): an item for a framework or checklist (see the open decision below).
+    - instance of (P31): conceptual framework (decided 2026-12-08). Look up the current item id on Wikidata before the edit.
     - author (P50): Sharoze Iftikhar (Q140312021).
     - publisher (P123): RevOpsDev, if it has an item.
     - DOI (P356): the concept DOI, in upper case as Wikidata expects.
@@ -29,4 +29,4 @@ Nothing in this list has been done yet. Each step says who does it.
 
 ## Open decision for step 11
 
-The site says the framework is not a web standard: it is a checklist and defines no protocol or format. "Standard" or "technical standard" as the instance of would contradict the site. A framework or checklist item fits the site's own words better. The owner picks the item.
+Decided 2026-12-08: "conceptual framework", not "standard" or "technical standard", because the site says the framework is not a web standard. Version decided the same day: 1.0, with the site's about page changed from "a working draft" to "version 1.0, open to revision".
