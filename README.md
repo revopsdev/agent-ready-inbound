@@ -51,4 +51,4 @@ Open an issue in this repository. Say which level and which part (test question,
 
 ## Licence
 
-The text in this repository is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). You may share and adapt it if you give credit. The full text is in `LICENSE-CC-BY-4.0`.
+The text in this repository is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). You may share and adapt it if you give credit. The full text is in `LICENSE`.
