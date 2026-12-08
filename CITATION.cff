@@ -1,0 +1,44 @@
+# CFF 1.2.0 allows only two values for type: software and dataset. There is no "standard" type.
+# "software" is the default and matches Enforced Approval. Zenodo reads .zenodo.json first when both
+# files exist, so the Zenodo record type (publication / technical note) is set there, not here.
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Agent-Ready Inbound"
+abstract: >-
+  Agent-ready inbound is the practice of making a business findable, answerable and bookable by a
+  buyer's AI assistant, so that the lead it sends can be traced in your CRM and a person confirms
+  anything that commits you. This document states the framework as five levels (Findable, Answerable,
+  Bookable, Attributable, Accountable). Each level has a test question and a passing line, with
+  informative notes on how to test, what to build and how each level fails.
+authors:
+  - family-names: Iftikhar
+    given-names: Sharoze
+    orcid: "https://orcid.org/0009-0007-6846-939X"
+version: "1.0"
+date-released: 2026-12-08
+license: CC-BY-4.0
+# doi: 10.5281/zenodo.TBD
+url: "https://agentreadyinbound.com"
+repository-code: "https://github.com/revopsdev/agent-ready-inbound"
+keywords:
+  - agent-ready inbound
+  - AI assistants
+  - AI agents
+  - B2B inbound
+  - revenue operations
+  - lead attribution
+  - MCP
+  - Model Context Protocol
+  - WebMCP
+  - human in the loop
+  - framework
+references:
+  - type: standard
+    title: "Enforced Approval: Server-side approval of exact agent actions"
+    authors:
+      - family-names: Iftikhar
+        given-names: Sharoze
+        orcid: "https://orcid.org/0009-0007-6846-939X"
+    doi: 10.5281/zenodo.24379987
+    url: "https://enforcedapproval.org"

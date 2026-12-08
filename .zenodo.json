@@ -1,0 +1,40 @@
+{
+  "title": "Agent-Ready Inbound",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "creators": [
+    {
+      "name": "Iftikhar, Sharoze",
+      "orcid": "0009-0007-6846-939X"
+    }
+  ],
+  "description": "Agent-ready inbound is the practice of making a business findable, answerable and bookable by a buyer's AI assistant, so that the lead it sends can be traced in your CRM and a person confirms anything that commits you. This document states the framework as five levels (Findable, Answerable, Bookable, Attributable, Accountable). Each level has a test question and a passing line, with informative notes on how to test, what to build and how each level fails. Version 1.0. Published by RevOpsDev. The text is licensed under CC BY 4.0.",
+  "version": "1.0",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "agent-ready inbound",
+    "AI assistants",
+    "AI agents",
+    "B2B inbound",
+    "revenue operations",
+    "lead attribution",
+    "MCP",
+    "Model Context Protocol",
+    "WebMCP",
+    "human in the loop",
+    "framework"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://agentreadyinbound.com",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    },
+    {
+      "identifier": "10.5281/zenodo.24379987",
+      "relation": "references",
+      "resource_type": "publication-technicalnote"
+    }
+  ],
+  "language": "eng"
+}
