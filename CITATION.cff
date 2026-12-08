@@ -18,7 +18,7 @@ authors:
 version: "1.0"
 date-released: 2026-12-08
 license: CC-BY-4.0
-# doi: 10.5281/zenodo.TBD
+doi: 10.5281/zenodo.24973891
 url: "https://agentreadyinbound.com"
 repository-code: "https://github.com/revopsdev/agent-ready-inbound"
 keywords:

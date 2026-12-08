@@ -1,5 +1,7 @@
 # Agent-Ready Inbound
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24973891.svg)](https://doi.org/10.5281/zenodo.24973891)
+
 Five levels a B2B business can test itself against, to see whether a buyer's AI assistant can find it, get straight answers, ask for a call, and leave a lead that a person still confirms.
 
 Version 1.0, dated 2026-12-08. Author: Sharoze Iftikhar. Published by RevOpsDev.
@@ -34,7 +36,9 @@ Sharoze Iftikhar. Enforced Approval: Server-side approval of exact agent actions
 
 ## How to cite
 
-Sharoze Iftikhar. Agent-Ready Inbound. Version 1.0, 2026. RevOpsDev. Zenodo. https://doi.org/10.5281/zenodo.TBD
+Sharoze Iftikhar. Agent-Ready Inbound. Version 1.0, 2026. RevOpsDev. Zenodo. https://doi.org/10.5281/zenodo.24973891
+
+That DOI always points to the latest version. Version 1.0 itself is https://doi.org/10.5281/zenodo.24973892.
 
 The DOI is filled in after the first release. See also `CITATION.cff`.
 
